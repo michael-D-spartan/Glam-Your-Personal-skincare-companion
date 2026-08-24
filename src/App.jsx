@@ -6,8 +6,11 @@ import confusedImg from './assets/media_1787314474976.png';
 import wastedImg from './assets/media_1787314474981.png';
 import heroImg from './assets/hero-new.png';
 import newLogoImg from './assets/glam-logo.png';
-import darkSpotsImg from './assets/media_1787314474950.png';
-import sensitivityImg from './assets/media_1787314474979.png';
+import prod1 from './assets/prod1.jpg';
+import prod2 from './assets/prod2.jpg';
+import prod3 from './assets/prod3.jpg';
+import prod4 from './assets/prod4.jpg';
+import prod5 from './assets/prod5.jpg';
 
 // Modal Component for Tally
 const WaitlistModal = ({ isOpen, onClose }) => {
@@ -168,7 +171,7 @@ function App() {
             </div>
             <div className="card">
               {/* Added actual image for Mismatched as requested */}
-              <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=100" alt="Mismatched" className="card-icon-img" style={{borderRadius: '16px', objectFit: 'cover'}} />
+              <img src={prod2} alt="Mismatched" className="card-icon-img" style={{borderRadius: '16px', objectFit: 'cover'}} />
               <h3>Mismatched</h3>
               <p>Routine not built for YOUR skin</p>
             </div>
@@ -223,19 +226,19 @@ function App() {
             </div>
             <div className="routine-items">
               <div className="routine-item">
-                <div className="routine-shape morning-shape" style={{height: 100, backgroundImage: 'url(https://images.unsplash.com/photo-1556228720-1c2f6bb54798?auto=format&fit=crop&w=200)'}}></div>
+                <div className="routine-shape morning-shape" style={{height: 100, backgroundImage: `url(${prod5})`}}></div>
                 <span className="morning-text">Cleanse</span>
               </div>
               <div className="routine-item">
-                <div className="routine-shape morning-shape" style={{height: 140, backgroundImage: 'url(https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=200)'}}></div>
+                <div className="routine-shape morning-shape" style={{height: 140, backgroundImage: `url(${prod1})`}}></div>
                 <span className="morning-text">Treat</span>
               </div>
               <div className="routine-item">
-                <div className="routine-shape morning-shape" style={{height: 120, backgroundImage: 'url(https://images.unsplash.com/photo-1570194065650-d99fb4b8ccb0?auto=format&fit=crop&w=200)'}}></div>
+                <div className="routine-shape morning-shape" style={{height: 120, backgroundImage: `url(${prod4})`}}></div>
                 <span className="morning-text">Hydrate</span>
               </div>
               <div className="routine-item">
-                <div className="routine-shape morning-shape" style={{height: 160, backgroundImage: 'url(https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=200)'}}></div>
+                <div className="routine-shape morning-shape" style={{height: 160, backgroundImage: `url(${prod3})`}}></div>
                 <span className="morning-text">Protect</span>
               </div>
             </div>
@@ -247,15 +250,15 @@ function App() {
             </div>
             <div className="routine-items">
               <div className="routine-item">
-                <div className="routine-shape night-shape" style={{height: 140, backgroundImage: 'url(https://images.unsplash.com/photo-1556228720-1c2f6bb54798?auto=format&fit=crop&w=200)'}}></div>
+                <div className="routine-shape night-shape" style={{height: 140, backgroundImage: `url(${prod5})`}}></div>
                 <span className="night-text">Cleanse</span>
               </div>
               <div className="routine-item">
-                <div className="routine-shape night-shape" style={{height: 120, backgroundImage: 'url(https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=200)'}}></div>
+                <div className="routine-shape night-shape" style={{height: 120, backgroundImage: `url(${prod2})`}}></div>
                 <span className="night-text">Repair</span>
               </div>
               <div className="routine-item">
-                <div className="routine-shape night-shape" style={{height: 160, backgroundImage: 'url(https://images.unsplash.com/photo-1570194065650-d99fb4b8ccb0?auto=format&fit=crop&w=200)'}}></div>
+                <div className="routine-shape night-shape" style={{height: 160, backgroundImage: `url(${prod4})`}}></div>
                 <span className="night-text">Moisturize</span>
               </div>
             </div>
@@ -289,33 +292,35 @@ function App() {
           <div className="product-card">
             <div className="product-tag">For Oily Zones</div>
             <div className="product-img-container">
-               <img src="https://images.unsplash.com/photo-1556228720-1c2f6bb54798?auto=format&fit=crop&w=300" alt="Balance Gel Cleanser" className="product-img" />
+               <img src={prod5} alt="Balance Gel Cleanser" className="product-img" />
             </div>
             <div className="product-info">
               <h3>Balance Gel Cleanser</h3>
-              <span>$24</span>
+              <span>₦2,400</span>
             </div>
             <button onClick={openModal} className="btn btn-dark" style={{width: '100%'}}>Add to Routine</button>
           </div>
 
-          <div className="product-card" style={{paddingTop: '24px'}}>
-            <div className="product-img-wrapper">
-               <img src={darkSpotsImg} alt="Radiance Vitamin C" className="full-product-img" />
+          <div className="product-card">
+            <div className="product-tag">For Dark Spots</div>
+            <div className="product-img-container">
+               <img src={prod1} alt="Radiance Vitamin C" className="product-img" />
             </div>
             <div className="product-info">
               <h3>Radiance Vitamin C</h3>
-              <span>$48</span>
+              <span>₦4,800</span>
             </div>
             <button onClick={openModal} className="btn btn-dark" style={{width: '100%'}}>Add to Routine</button>
           </div>
 
-          <div className="product-card" style={{paddingTop: '24px'}}>
-            <div className="product-img-wrapper">
-               <img src={sensitivityImg} alt="Barrier Restore Cream" className="full-product-img" />
+          <div className="product-card">
+            <div className="product-tag">For Sensitivity</div>
+            <div className="product-img-container">
+               <img src={prod3} alt="Barrier Restore Cream" className="product-img" />
             </div>
             <div className="product-info">
               <h3>Barrier Restore Cream</h3>
-              <span>$36</span>
+              <span>₦3,600</span>
             </div>
             <button onClick={openModal} className="btn btn-dark" style={{width: '100%'}}>Add to Routine</button>
           </div>
