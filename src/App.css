@@ -28,9 +28,9 @@ html { scroll-behavior: smooth; }
 .mobile-menu a { text-decoration: none; color: #43154D; font-weight: bold; font-size: 18px; }
 
 /* Hero */
-.hero { padding: 60px 0 100px; display: grid; grid-template-columns: 1fr 1fr; grid-template-areas: "text image" "features image"; align-items: center; gap: 0 40px; }
+.hero { padding: 0 0 100px; display: grid; grid-template-columns: 1fr 1fr; grid-template-areas: "text image" "features image"; align-items: center; gap: 0 40px; }
 .hero-text { grid-area: text; z-index: 2; align-self: end; padding-bottom: 30px; }
-.hero h1 { font-size: 56px; line-height: 1.1; margin-bottom: 24px; color: #43154D; font-weight: 800; }
+.hero h1 { font-size: 56px; margin-bottom: 24px; color: #43154D; font-weight: 800; }
 .hero p { font-size: 16px; color: #4a4a4a; margin-bottom: 40px; line-height: 1.6; max-width: 480px; }
 .hero-btns { display: flex; gap: 16px; margin-bottom: 40px; }
 .hero-features { grid-area: features; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; font-weight: 600; font-size: 14px; color: #666; align-self: start; }
