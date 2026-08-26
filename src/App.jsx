@@ -356,7 +356,7 @@ function App() {
         <h2>Stop Guessing.<br/>Start Knowing Your Skin.</h2>
         <p className="sub">Join thousands who finally found their perfect routine.</p>
         <button onClick={openModal} className="btn btn-white cta-btn">Join The Waitlist</button>
-        <p className="note">No credit card required for analysis • Results in 30 seconds</p>
+        <p className="note">Smart analysis. Personalized to you. Delivered in seconds</p>
       </section>
 
       {/* Footer */}
@@ -374,7 +374,7 @@ function App() {
           </div>
         </div>
         <div className="footer-bottom">
-          <p>© 2026 Glam Skincare AI. All rights reserved.</p>
+          <p>© 2026 Glam Skin companion. All rights reserved.</p>
         </div>
       </footer>
     </div>
