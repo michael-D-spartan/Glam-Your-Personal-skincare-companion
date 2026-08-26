@@ -220,17 +220,18 @@ html { scroll-behavior: smooth; }
         grid-template-columns: 1fr; 
         grid-template-areas: "text" "image" "features"; 
         text-align: center; 
-        gap: 40px 0;
+        gap: 20px 0;
+        padding: 20px 0 40px;
     }
     .hero-text { padding-bottom: 0; }
-    .hero h1 { font-size: 40px; }
-    .hero p { margin: 0 auto 32px; }
-    .hero-btns { flex-direction: column; max-width: 300px; margin: 0 auto 40px; width: 100%; }
-    .hero-btns .btn { width: 100%; padding: 18px 24px; font-size: 16px; }
-    .hero-features { margin: 0 auto; max-width: 320px; gap: 24px; justify-items: start; }
-    .hero-feature-item { font-size: 15px; font-weight: 600; }
-    .hero-img { border-radius: 0; box-shadow: none; }
-    .hero-image-container { margin: 0 -24px; } /* bleed edge to edge if needed */
+    .hero h1 { font-size: 32px; margin-bottom: 12px; }
+    .hero p { margin: 0 auto 20px; font-size: 14px; }
+    .hero-btns { flex-direction: column; max-width: 300px; margin: 0 auto 24px; width: 100%; }
+    .hero-btns .btn { width: 100%; padding: 16px 24px; font-size: 15px; }
+    .hero-features { margin: 0 auto; max-width: 320px; gap: 16px; justify-items: start; }
+    .hero-feature-item { font-size: 14px; font-weight: 600; }
+    .hero-img { max-width: 80%; max-height: 50vh; }
+    .hero-image-container { margin: 0; }
 
     .cards-grid, .steps-grid, .products-grid, .protection-grid { grid-template-columns: 1fr; }
     .routines-grid { grid-template-columns: 1fr; }
